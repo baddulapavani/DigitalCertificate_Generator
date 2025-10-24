@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certificate of Appreciation Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>🎓 Online Certificate Generator</h1>
+  </header>
+
+  <!-- Main Section -->
+  <main>
+    <!-- Form Section -->
+    <section class="form-section" id="formSection">
+      <h2>Enter Certificate Details</h2>
+      <form id="certificateForm">
+        <label for="name">👤 Student Name:</label>
+        <input type="text" id="name" placeholder="Enter student name" required>
+
+        <label for="course">📘 Course Title:</label>
+        <input type="text" id="course" placeholder="Enter course title" required>
+
+        <label for="startDate">🚀 Start Date:</label>
+        <input type="date" id="startDate" required>
+
+        <label for="date">📅 Completion Date:</label>
+        <input type="date" id="date" required>
+
+        <button type="submit" class="btn">🏅Generate Certificate</button>
+      </form>
+    </section>
+
+    <!-- Certificate Section -->
+    <section class="certificate-section">
+      <div id="certificate" class="certificate" style="display: none;">
+        <div class="gold-frame">
+          <h1>CERTIFICATE<br><span>OF APPRECIATION</span></h1>
+          <p class="small-text">THIS CERTIFICATE IS PRESENTED TO</p>
+
+          <h2 id="certName" class="name">Your Name</h2>
+
+          <p class="message">
+            for successfully completing the course<br>
+            <b id="certCourse">Course Title</b><br>
+            <i>We appreciate your dedication and effort.</i>
+          </p>
+
+          <p class="duration">Course Duration: 
+            <span id="certStartDate"></span> to 
+            <span id="certEndDate"></span>
+          </p>
+
+          <div class="footer">
+            <div class="signature">
+              <div class="line"></div>
+              <p><b>Kishore Kumar G H</b><br>Head Manager</p>
+            </div>
+           
+            <div class="seal">🏅</div>
+
+            <div class="signature">
+              <div class="line"></div>
+              <p><b>Dheeraj Kothari</b><br>Co-Founder</p>
+            </div>
+          </div>
+
+          <p class="date">Date: <span id="certDate"></span></p>
+          <p class="certid">Certificate ID: <span id="certID"></span></p>
+        </div>
+      </div>
+
+      <button id="downloadBtn" class="btn download" style="display: none;">⬇️ Download PDF</button>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Certificate Generator | Designed by Pavani 💛</p>
+  </footer>
+
+  <!-- JS Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
